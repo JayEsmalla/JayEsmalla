@@ -1,32 +1,36 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=120&section=header" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:0D1117,50:1D4ED8,100:58A6FF&section=header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=30&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+curious+human!;Think.+Code.+Create.;Making+machines+think.;Currently+building+something..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=32&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=60&lines=Hello%2C+World!;Powered+by+Curiosity.;Built+with+Imagination." alt="Hello World"/>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280"/>
-
-### 🧠 Curious mind. Creative code.
-
-`Computer Science` · `Artificial Intelligence` · `Development`
-
-Turning curiosity into code and ideas into reality.
+<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="260" alt="Coding animation"/>
 
 <br>
 
-### ⚡ My Playground
+**A curious mind in a world of infinite possibilities.**
 
-<img src="https://skillicons.dev/icons?i=python,flutter,dart,js,react,firebase,sklearn,git&theme=dark&perline=8"/>
+Computer Science · Artificial Intelligence · Software Development
 
-<br><br>
-
-<img src="https://img.shields.io/badge/STATUS-Always_Learning-58A6FF?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/MODE-Building-58A6FF?style=flat-square&labelColor=0D1117"/>
+<sub>Exploring intelligence, crafting experiences, and building things that matter.</sub>
 
 <br><br>
 
-### 🐍 Feeding the Snake
+<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"/>
+
+**Tools of the trade**
+
+<img src="https://skillicons.dev/icons?i=python,dart,flutter,js,react,sklearn,firebase,git&theme=dark&perline=8" alt="Tech Stack"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/curiosity-∞-58A6FF?style=flat-square&labelColor=161B22"/>
+<img src="https://img.shields.io/badge/status-in_progress-58A6FF?style=flat-square&labelColor=161B22"/>
+
+<br><br>
+
+**Every commit counts.**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaeqwrty/jaeqwrty/output/github-contribution-grid-snake-dark.svg">
@@ -36,10 +40,8 @@ Turning curiosity into code and ideas into reality.
 
 <br>
 
-<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="45"/>
+<sub>✦ Stay curious. Keep creating. ✦</sub>
 
-**Less noise. More creation.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=100&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:58A6FF,50:1D4ED8,100:0D1117&section=footer"/>
 
 </div>
